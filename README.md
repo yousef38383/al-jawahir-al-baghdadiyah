@@ -3,16 +3,12 @@
 ## معلومات الكتاب
 
 **العنوان:** الجواهر البغدادية في حوار الشيعة الامامية  
-**Title:** Al-Jawahir Al-Baghdadiyah fi Hiwar Al-Shia Al-Imamiyah
 
 **المؤلف:** أبي عبد الرحمن أحمد بن عبد الله بن عباس البغدادي  
-**Author:** Abu Abdur Rahman Ahmad bin Abdullah bin Abbas Al-Baghdadi
 
 **الناشر:** غير محدد  
-**Publisher:** غير محدد
 
 **سنة النشر:** غير محدد  
-**Year:** غير محدد
 
 ## نبذة عن الكتاب
 
